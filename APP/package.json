@@ -19,7 +19,7 @@
     "q": "",
     "request": "",
     "request-promise": "^4.1.1",
-    "simple-git": "^1.62.0",
+    "simple-git": "^3.30.0",
     "string": "^3.3.3",
     "supervisor": "^0.11.0",
     "winston": "^2.3.0",
